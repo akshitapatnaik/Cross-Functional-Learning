@@ -1,3 +1,4 @@
-# Module 2: Git & GitLab Fundamentals
+## Branching Practice
 
-This module covers Git and GitLab basics, Git commands, repository history, merge requests, and the difference between merge and rebase.
+Created a feature branch to understand Git branching and Pull Request workflows.
+
